@@ -13,6 +13,7 @@ Julia Persson is a Copenhagen-based digital health founder and policy architect 
 
 - [Scita Health](https://scita.health): Clinical decision support tools helping women prevent chronic disease through a personalised, bio-adaptive approach. Fixed clinical rules decide; AI talks with her in plain language and cannot change the results. Focus on perimenopause and menopause. Scita meno, the free midlife symptom map, live since October 2026; personalised Scita in pilot development. Participating organisation in the WHO/Europe Public Health Innovation Platform.
 - [Nordic Charter for Women's Health 2040](https://womenshealth2040.org): Pan-Nordic coordination framework: an open commons, not an organisation. 136 contributors across 5 countries. Methodology published in The Lancet Obstetrics, Gynaecology, & Women's Health (January 2026). Implementation Playbook published 28 May 2026 at BLOX, Copenhagen, with the Copenhagen Institute for Futures Studies. Weekly Nordic Intelligence Brief, Funding Radar and Events Telescope at womenshealth2040.org.
+- [FlexIT ApS](https://flexit.tech): co-owner with Lars-Olov Persson. Builds and runs the intelligence engine behind the Women's Health 2040 Brief, Funding Radar and Events Telescope; its commercial work is kept separate from WH2040.
 
 ## Advisory roles
 
