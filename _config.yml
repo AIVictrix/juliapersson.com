@@ -10,7 +10,8 @@ email: julia@scita.health
 description: >-
   Founder & CEO of Scita Health. Building AI-powered precision prevention for women
   navigating perimenopause and menopause. Founding Architect, Nordic Charter for
-  Women's Health 2040, published in The Lancet.
+  Women's Health 2040, whose methodology article was published in The Lancet
+  Obstetrics, Gynaecology, & Women's Health.
 
 # Google Analytics
 google_analytics: G-EMBYLELM4B
@@ -26,3 +27,11 @@ exclude:
 plugins:
   - jekyll-seo-tag
   - jekyll-sitemap
+
+# The bio PDF has one address in the sitemap. The second address serves the
+# same file for old links (GitHub Pages cannot redirect a PDF).
+defaults:
+  - scope:
+      path: "assets/Julia_Persson_Professional_Bio.pdf"
+    values:
+      sitemap: false
